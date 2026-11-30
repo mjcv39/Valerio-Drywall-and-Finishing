@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valerio Drywall & Finishing</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#8a5a36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238a5a36'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='white' font-family='Georgia'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+<header id="site-header"></header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><h1 data-i18n="contact.title"></h1><p data-i18n="contact.text"></p></div></section>
+<section><div class="wrap"><div class="notice" data-i18n="contact.unsure"></div>
+<div class="contact-grid"><div><h2 data-i18n="contact.info"></h2><div data-render="contact-details"></div></div>
+<form id="quote-form" class="panel" novalidate><h2 id="quote" data-i18n="form.title"></h2>
+<div class="row2"><div class="f"><label for="f-name"><span data-i18n="form.name"></span> <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="f"><label for="f-phone"><span data-i18n="form.phone"></span> <span class="req">*</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div></div>
+<div class="row2"><div class="f"><label for="f-email" data-i18n="form.email"></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+<div class="f"><label for="f-lang" data-i18n="form.lang"></label><select id="f-lang" name="language"><option value="English" data-i18n="form.english"></option><option value="Spanish" data-i18n="form.spanish"></option><option value="Either" data-i18n="form.either"></option></select></div></div>
+<div class="f"><label for="f-svc" data-i18n="form.service"></label><select id="f-svc" name="service"></select></div>
+<div class="f"><label for="f-msg"><span data-i18n="form.desc"></span> <span class="req">*</span></label><textarea id="f-msg" name="message" required data-i18n-ph="form.desc.ph"></textarea></div>
+<div class="f"><label for="f-photo" data-i18n="form.photo"></label><input id="f-photo" name="photos" type="file" accept="image/*" multiple><p class="help" data-i18n="form.photo.help"></p></div>
+<fieldset><legend data-i18n="form.method"></legend><div class="radios">
+<label><input type="radio" name="contact_method" value="Phone call" checked><span data-i18n="form.m.phone"></span></label>
+<label><input type="radio" name="contact_method" value="Text message"><span data-i18n="form.m.text"></span></label>
+<label><input type="radio" name="contact_method" value="Email"><span data-i18n="form.m.email"></span></label></div></fieldset>
+<button class="btn btn-accent" type="submit" data-i18n="btn.send"></button>
+<p id="form-msg" class="form-msg" role="status" tabindex="-1"></p></form></div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
