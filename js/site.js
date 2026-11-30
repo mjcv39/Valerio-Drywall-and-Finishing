@@ -3,7 +3,7 @@
   var S = window.SITE, D = window.I18N;
   var page = document.body.dataset.page || "home";
   var lang = "en", hooks = [];
-  try { lang = localStorage.getItem("lang") || ""; } catch (e) {}
+  try { lang = sessionStorage.getItem("lang") || ""; } catch (e) {}
   var hadChoice = lang === "en" || lang === "es";
   if (!hadChoice) {
     lang = (navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en";
@@ -94,7 +94,7 @@
     hooks.forEach(function (f) { f(); });
   }
   function setLang(l) {
-    lang = l; try { localStorage.setItem("lang", l); } catch (e) {}
+    lang = l; try { sessionStorage.setItem("lang", l); } catch (e) {}
     apply();
   }
   document.addEventListener("click", function (e) {
