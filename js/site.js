@@ -1,4 +1,5 @@
 (function () {
+  var MARK = '<svg viewBox="0 0 120 120" aria-hidden="true"><polygon fill="var(--logo-a)" points="8,56 60,10 112,56 98,56 60,22 22,56"/><polygon fill="var(--logo-b)" points="30,64 44,64 60,92 76,64 90,64 60,108"/><rect fill="var(--logo-c)" x="54" y="36" width="12" height="6" rx="3"/></svg>';
   var S = window.SITE, D = window.I18N;
   var page = document.body.dataset.page || "home";
   var lang = "en", hooks = [];
@@ -25,7 +26,7 @@
       '<button type="button" data-setlang="es" lang="es">ES</button></div>';
   }
   function logo() {
-    return '<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">V</span>' +
+    return '<a class="logo" href="index.html">' + MARK +
       '<span class="logo-text">' + esc(S.name) + '</span></a>';
   }
   var hdr = $("#site-header");
@@ -63,7 +64,7 @@
   function showWelcome() {
     ov = document.createElement("div");
     ov.className = "welcome"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "wt");
-    ov.innerHTML = '<div class="welcome-card"><span class="logo-mark big" aria-hidden="true">V</span>' +
+    ov.innerHTML = '<div class="welcome-card">' + MARK + '' +
       '<p class="welcome-name">' + esc(S.name) + '</p><h2 id="wt">' + D.en["welcome.title"] + '</h2><p>' + D.en["welcome.sub"] + '</p>' +
       '<div class="welcome-btns"><button class="btn btn-accent" data-pick="en" lang="en">English</button>' +
       '<button class="btn btn-olive" data-pick="es" lang="es">Español</button></div></div>';

@@ -8,4 +8,4 @@ A static, bilingual (English / Español) website. No build step: open `index.htm
 - Photos: put images in `images/` and set `photo`, `before`, `after` in `js/config.js`. Add new projects at the top of `PROJECTS`.
 - Contact form: set `formEndpoint` in `config.js` (e.g. a Formspree URL) to receive submissions with photos. Without it, the form opens the visitor's email app.
 - For local SEO also set `url`, `address`, `city`, `state` in `config.js`, and update the phone in the `tel:` links of the "Call Now" buttons (they are updated automatically by JS).
-- Colors: CSS variables at the top of `css/styles.css`. Hero photo: set `--hero-img: url(images/hero.jpg)` on `.hero`.
+- Colors: CSS variables at the top of `css/styles.css` (navy / blue / gold from the logo). Dark mode follows the visitor's device setting automatically. Logo: `images/logo.svg` and the inline mark in `js/site.js`. Hero photo: set `--hero-img: url(images/hero.jpg)` on `.hero`.
