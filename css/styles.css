@@ -200,3 +200,7 @@ form.panel{box-shadow:none;border:1px solid var(--line2);border-top:4px solid va
  .fab{right:0;left:0;bottom:0;border-radius:0;text-align:center;padding:14px;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;box-shadow:0 -2px 10px rgba(0,0,0,.15)}
  body{padding-bottom:52px}
 }
+
+/* real project photos are portrait */
+.proj img,.proj .ph{aspect-ratio:4/5;object-position:center 40%}
+@media(max-width:860px){.proj img,.proj .ph{aspect-ratio:4/5}}
