@@ -5,23 +5,19 @@
    ========================================================================== */
 window.SITE = {
   name: "Valerio Drywall & Finishing",
-  // PLACEHOLDER contact info — replace with the real details
-  phone: "(000) 000-0000",
-  phoneRaw: "+10000000000",
+  // Contact info (email is still a PLACEHOLDER — replace with the real address)
+  phone: "(919) 706-3071",
+  phoneRaw: "+19197063071",
   email: "hello@example.com",
   address: "",                      // optional street address (for Google / local SEO)
-  city: "[Your City]", state: "[ST]",
+  city: "Raleigh", state: "NC",
   url: "",                          // final website address, e.g. https://valeriodrywall.com
   area: {
-    en: "[Your City] and surrounding communities",
-    es: "[Su ciudad] y comunidades cercanas"
+    en: "Raleigh, NC and surrounding areas",
+    es: "Raleigh, NC y áreas cercanas"
   },
-  communities: ["[Town / City 1]", "[Town / City 2]", "[Town / City 3]", "[Town / City 4]"],
-  hours: [
-    { en: "Monday – Friday: 7:00 am – 5:00 pm", es: "Lunes a viernes: 7:00 am – 5:00 pm" },
-    { en: "Saturday: by appointment",            es: "Sábado: con cita previa" },
-    { en: "Sunday: closed",                      es: "Domingo: cerrado" }
-  ],                                // PLACEHOLDER hours
+  communities: ["Raleigh", "Durham", "Cary", "Garner", "Wake Forest", "Apex", "Morrisville", "Holly Springs", "Fuquay-Varina", "Knightdale", "Wendell", "Zebulon", "Clayton", "Chapel Hill"],
+  hours: [],                        // no set hours (leave empty to hide the hours block)
   social: { facebook: "", instagram: "", youtube: "", google: "", yelp: "" }, // leave "" to hide
   reviewLinks: [],                  // e.g. [{ label: "Google Reviews", url: "https://..." }]
 
@@ -69,6 +65,14 @@ window.SERVICES = [
     name: { en: "Doors, Windows & Trim", es: "Puertas, ventanas y molduras" },
     desc: { en: "Door and window installation, baseboards, crown molding and casing.",
             es: "Instalación de puertas y ventanas, zoclos, molduras y marcos." } },
+  { id: "tile", icon: "🔲", photo: "images/placeholders/svc-tile.svg",
+    name: { en: "Tile Installation & Repairs", es: "Instalación y reparación de azulejo" },
+    desc: { en: "Floors, walls, backsplashes and showers, installed or repaired with clean, even lines.",
+            es: "Pisos, paredes, salpicaderos y regaderas, instalados o reparados con líneas limpias y parejas." } },
+  { id: "decks", icon: "🏡", photo: "images/placeholders/deck.svg",
+    name: { en: "Decks & Fences", es: "Terrazas y cercas" },
+    desc: { en: "New decks and fences, plus repairs and refreshes for the ones you already have.",
+            es: "Terrazas y cercas nuevas, además de reparaciones y renovación de las que ya tiene." } },
   { id: "repairs", icon: "🔧", photo: "images/placeholders/svc-repairs.svg",
     name: { en: "General Home Repairs", es: "Reparaciones generales del hogar" },
     desc: { en: "The small and medium fixes around the house that keep piling up.",

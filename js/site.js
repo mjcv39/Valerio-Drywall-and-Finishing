@@ -230,7 +230,7 @@
         return '<a href="' + esc(S.social[k]) + '" target="_blank" rel="noopener">' + k.charAt(0).toUpperCase() + k.slice(1) + '</a>'; }).join(" · ");
       ci.innerHTML = '<h3>' + esc(t("contact.phone")) + '</h3><p><a class="big-link" href="tel:' + esc(S.phoneRaw) + '">' + esc(S.phone) + '</a></p>' +
         '<h3>' + esc(t("contact.email")) + '</h3><p><a class="big-link" href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a></p>' +
-        '<h3>' + esc(t("contact.hours")) + '</h3><p>' + S.hours.map(function (h) { return esc(L(h)); }).join("<br>") + '</p>' +
+        (S.hours.length ? '<h3>' + esc(t("contact.hours")) + '</h3><p>' + S.hours.map(function (h) { return esc(L(h)); }).join("<br>") + '</p>' : "") +
         '<h3>' + esc(t("contact.area")) + '</h3><p>' + esc(L(S.area)) + '<br>' + S.communities.map(esc).join(" · ") + '</p>' +
         (soc ? '<h3>' + esc(t("contact.follow")) + '</h3><p>' + soc + '</p>' : "");
     });
