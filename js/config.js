@@ -24,7 +24,7 @@ window.SITE = {
   // Contact form: paste a Formspree / Getform / Basin endpoint (https://formspree.io/f/xxxx)
   // to receive submissions (with photos) by email. Left empty, the form opens the
   // visitor's email app with the details filled in.
-  formEndpoint: ""
+  formEndpoint: "https://formspree.io/f/mnpdevzo"
 };
 
 /* ---- Services (add, remove or reword freely). `photo` is optional. ---- */
