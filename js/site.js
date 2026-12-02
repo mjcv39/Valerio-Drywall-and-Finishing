@@ -162,6 +162,21 @@
         '</h3><p>' + esc(L(p.desc)) + '</p><p class="meta">' + esc(meta) + '</p></div></article>';
     }
     var shown = [];
+    // Phones only: project cards fade in as they scroll into view (desktop is unchanged).
+    var fadeIO = null;
+    function fadeCards() {
+      var phone = window.matchMedia && window.matchMedia("(max-width: 860px)").matches;
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (fadeIO) { fadeIO.disconnect(); fadeIO = null; }
+      if (!phone || calm || !("IntersectionObserver" in window)) return;
+      var cards = $$(".proj", gl);
+      fadeIO = new IntersectionObserver(function (en) {
+        en.forEach(function (x) {
+          if (x.isIntersecting) { x.target.classList.add("fade-in"); fadeIO.unobserve(x.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      cards.forEach(function (c) { c.classList.add("fade-ready"); fadeIO.observe(c); });
+    }
     window.SiteApp.onLang(function () {
       if (bar) {
         var cats = ["all"]; window.PROJECTS.forEach(function (p) { if (cats.indexOf(p.category) < 0) cats.push(p.category); });
@@ -170,6 +185,7 @@
       }
       shown = window.PROJECTS.filter(function (p) { return filter === "all" || p.category === filter; }).slice(0, featured || undefined);
       gl.innerHTML = shown.map(card).join("") || '<p>' + esc(t("work.empty")) + '</p>';
+      fadeCards();
     });
     if (bar) bar.addEventListener("click", function (e) {
       var b = e.target.closest("[data-cat]"); if (!b) return; filter = b.dataset.cat;

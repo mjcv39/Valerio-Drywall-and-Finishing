@@ -206,3 +206,9 @@ form.panel{box-shadow:none;border:1px solid var(--line2);border-top:4px solid va
 @media(max-width:860px){.proj img,.proj .ph{aspect-ratio:4/5}}
 
 @media(max-width:860px){.hero{background:linear-gradient(180deg,rgba(23,64,106,.62),rgba(23,64,106,.62)),#1c4f80 url(../images/hero-logo.svg) 78% center/cover no-repeat}}
+
+/* phones only: gallery cards fade in on scroll */
+@media(max-width:860px){
+ .proj.fade-ready{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+ .proj.fade-ready.fade-in{opacity:1;transform:none}
+}
