@@ -5,10 +5,10 @@
    ========================================================================== */
 window.SITE = {
   name: "Valerio Drywall & Finishing",
-  // Contact info (email is still a PLACEHOLDER — replace with the real address)
+  // Contact info (email confirmed)
   phone: "(919) 706-3071",
   phoneRaw: "+19197063071",
-  email: "hello@example.com",
+  email: "contact@valeriobuilds.com",
   address: "",                      // optional street address (for Google / local SEO)
   city: "Raleigh", state: "NC",
   url: "",                          // final website address, e.g. https://valeriodrywall.com

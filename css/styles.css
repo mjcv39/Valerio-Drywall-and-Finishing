@@ -38,7 +38,7 @@ p{margin:0 0 1em}.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn:disabled{opacity:.6;cursor:wait}
 /* hero */
-.hero{position:relative;color:#fff;padding:110px 0 120px;background:linear-gradient(100deg,rgba(28,79,128,.92),rgba(47,127,193,.72)),var(--hero-img,url(../images/placeholders/hero.svg)),repeating-linear-gradient(135deg,#2a6fae 0 22px,#3178b6 22px 44px);background-size:cover;background-position:center}
+.hero{position:relative;color:#fff;padding:110px 0 120px;background:#1c4f80 url(../images/hero-logo.svg) right center/cover no-repeat}
 .hero h1,.hero h2{color:#fff;max-width:14em}.hero h1 em{font-style:normal;color:#f0b64a}
 .hero p.lead{font-size:1.2rem;max-width:36em;color:#f4ece0}
 .eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--link);margin-bottom:10px}
@@ -204,3 +204,5 @@ form.panel{box-shadow:none;border:1px solid var(--line2);border-top:4px solid va
 /* real project photos are portrait */
 .proj img,.proj .ph{aspect-ratio:4/5;object-position:center 40%}
 @media(max-width:860px){.proj img,.proj .ph{aspect-ratio:4/5}}
+
+@media(max-width:860px){.hero{background:linear-gradient(180deg,rgba(23,64,106,.62),rgba(23,64,106,.62)),#1c4f80 url(../images/hero-logo.svg) 78% center/cover no-repeat}}
