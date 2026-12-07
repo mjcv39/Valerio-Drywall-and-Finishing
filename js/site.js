@@ -258,6 +258,26 @@
     $$(".reveal").forEach(function (el) { io.observe(el); });
   } else { $$(".reveal").forEach(function (el) { el.classList.add("in"); }); }
 
+  // Always fetch fresh copies of other pages: tag internal page links with this build's version
+  // so a browser can't reuse an old saved copy of about.html, services.html, etc.
+  (function () {
+    var me = document.currentScript || $("script[src*='site.js']");
+    var m = me && /[?&]v=(\w+)/.exec(me.getAttribute("src") || "");
+    if (!m) return;
+    var ver = m[1];
+    function tag() {
+      $$("a[href]").forEach(function (a) {
+        var h = a.getAttribute("href");
+        if (!/^[\w-]+\.html(\?[^#]*)?(#.*)?$/.test(h) || /[?&]b=/.test(h)) return;
+        var hash = "", i = h.indexOf("#");
+        if (i > -1) { hash = h.slice(i); h = h.slice(0, i); }
+        a.setAttribute("href", h + (h.indexOf("?") > -1 ? "&" : "?") + "b=" + ver + hash);
+      });
+    }
+    tag();
+    if ("MutationObserver" in window) new MutationObserver(tag).observe(document.body, { childList: true, subtree: true });
+  })();
+
   $$("[data-tel]").forEach(function (a) { a.href = "tel:" + S.phoneRaw; });
   apply();
   if (!hadChoice) showWelcome();
