@@ -17,7 +17,7 @@
   window.SiteApp = { t: t, L: L, esc: esc, onLang: function (f) { hooks.push(f); f(); }, get lang() { return lang; } };
 
   var pages = [["home", "index.html"], ["about", "about.html"], ["services", "services.html"],
-    ["work", "gallery.html"], ["testimonials", "testimonials.html"], ["contact", "contact.html"]];
+    ["work", "gallery.html"], ["contact", "contact.html"]];
 
   /* ---------- header / footer ---------- */
   function langSwitch(cls) {
@@ -121,19 +121,6 @@
           (s.photo ? img(s.photo, L(s.name)) : '<div class="ph ph-icon"><span aria-hidden="true">' + s.icon + '</span></div>') + '</div>' +
           '<div class="card-body"><h3>' + esc(L(s.name)) + '</h3><p>' + esc(L(s.desc)) + '</p>' +
           '<a class="link" href="contact.html?service=' + esc(s.id) + '#quote">' + esc(t("btn.inquire")) + ' →</a></div></article>';
-      }).join("");
-    });
-  }
-
-  // testimonials
-  var tm = $("[data-render=testimonials]");
-  if (tm) {
-    var tl = parseInt(tm.dataset.limit || "0", 10);
-    window.SiteApp.onLang(function () {
-      tm.innerHTML = window.TESTIMONIALS.slice(0, tl || undefined).map(function (x) {
-        return '<figure class="card quote"><blockquote>“' + esc(L(x.quote)) + '”</blockquote><figcaption><strong>' + esc(x.name) +
-          '</strong> · ' + esc(L(x.project)) + (x.placeholder ? '<span class="tag">' + esc(t("test.placeholder")) + '</span>' : "") +
-          '</figcaption></figure>';
       }).join("");
     });
   }
