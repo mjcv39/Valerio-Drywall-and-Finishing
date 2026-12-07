@@ -11,7 +11,7 @@ window.SITE = {
   email: "contact@valeriobuilds.com",
   address: "",                      // optional street address (for Google / local SEO)
   city: "Raleigh", state: "NC",
-  url: "",                          // final website address, e.g. https://valeriodrywall.com
+  url: "https://www.valeriobuilds.com",                          // final website address, e.g. https://valeriodrywall.com
   area: {
     en: "Raleigh, NC and surrounding areas",
     es: "Raleigh, NC y áreas cercanas"
