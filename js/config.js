@@ -144,6 +144,12 @@ window.PROJECTS = [
     desc:  { en: "Textured white tile being set with spacers for even lines.", es: "Azulejo blanco con textura, colocado con separadores para líneas parejas." },
     type:  { en: "Tile", es: "Azulejo" },
     work:  { en: "", es: "" },
+    location: "" },
+  { id: "p10", category: "remodeling", photo: "images/projects/shower-install.jpg", before: "", after: "",
+    title: { en: "Shower unit install", es: "Instalación de regadera" },
+    desc:  { en: "New shower surround set in place with fresh plumbing, ready for finishing.", es: "Regadera nueva instalada con plomería nueva, lista para el acabado." },
+    type:  { en: "Remodeling", es: "Remodelación" },
+    work:  { en: "", es: "" },
     location: "" }
 ];
 
